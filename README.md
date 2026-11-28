@@ -2,8 +2,6 @@
 
 Convex-Weighted Longitudinal MRI Generation and Global-Local-Clinical Fusion for Next-Visit Alzheimer's Disease Stage Prediction | ICMLDE 2026
 
-Maintainer: Snigdhajyoti Rakshit (@Snigdho2005)
-
 ## Overview
 
 The research framework combines a 3D skip-connected longitudinal MRI generator, global/local/clinical feature fusion, and probability averaging across three classifiers for next-visit CN/MCI/AD prediction.
